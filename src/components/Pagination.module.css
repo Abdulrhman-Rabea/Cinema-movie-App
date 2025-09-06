@@ -1,0 +1,39 @@
+.pagination {
+	display: flex;
+	gap: 8px;
+	justify-content: center;
+	align-items: center;
+	margin: 20px 0;
+	flex-wrap: wrap;
+}
+
+.pageBtn,
+.navBtn {
+	background: #fff;
+	border: 1px solid #dcdcdc;
+	color: #203075;
+	font-size: 14px;
+	padding: 6px 12px;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.2s ease-in-out;
+}
+
+.pageBtn:hover,
+.navBtn:hover {
+	background: #203075;
+	color: #fff;
+}
+
+.active {
+	background: linear-gradient(135deg, #203075, #233682);
+	color: #fff;
+	border: none;
+	font-weight: bold;
+}
+
+.navBtn:disabled {
+	background: #f0f0f0;
+	color: #999;
+	cursor: not-allowed;
+}
